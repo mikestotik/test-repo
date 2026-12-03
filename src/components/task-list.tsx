@@ -3,6 +3,10 @@ import { EmptyState } from "@/components/empty-state"
 export interface Task {
   id: string
   title: string
+  /** Board column the task sits in; exported verbatim to CSV. */
+  status: string
+  /** Assignee display name; empty when the task is unassigned. */
+  assignee?: string
 }
 
 interface TaskListProps {
